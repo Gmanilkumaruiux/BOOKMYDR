@@ -4,7 +4,7 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig({
-  base: "/BookMyDoctor/",
+  base: "/BookmyDoctor/",
   plugins: [react(), tailwindcss()],
   resolve: {
     alias: {
